@@ -1,0 +1,382 @@
+{
+  "scenarios": [
+    {
+      "scenario_name": "Cardiac Arrest",
+      "keywords": ["unconscious", "not breathing", "cardiac arrest", "cpr", "no pulse", "collapsed suddenly", "unresponsive"],
+      "example_input": "Patient collapsed suddenly, is completely unresponsive and is not breathing.",
+      "protocols": [
+        "**Matched Protocol: Cardiac Arrest**",
+        "Ensure scene safety before approaching. Don appropriate PPE.",
+        "Tap shoulders firmly and shout — confirm patient is unresponsive.",
+        "Call for help immediately and send someone to retrieve the AED.",
+        "Check for normal breathing and a pulse simultaneously (maximum 10 seconds).",
+        "If no pulse and no normal breathing — begin CPR immediately: 30 chest compressions, 2 rescue breaths.",
+        "Compress the centre of the chest at least 5cm deep at 100–120 compressions per minute. Allow full chest recoil.",
+        "As soon as the AED arrives — switch it on, attach pads as indicated, and follow voice prompts. Ensure everyone is clear before a shock is delivered.",
+        "Continue CPR with minimal interruptions. Rotate compressors every 2 minutes to maintain quality.",
+        "Manage the airway — use a jaw thrust or head-tilt chin-lift. Insert a nasal airway or BVM if available and trained.",
+        "Do not stop CPR until: an ALS team takes over, the patient shows clear signs of life, or you are physically unable to continue.",
+        "Request ALS/advanced provider response immediately and prepare for urgent transport."
+      ]
+    },
+    {
+      "scenario_name": "Suspected Acute Myocardial Infarction (AMI)",
+      "keywords": ["chest pain", "heart attack", "myocardial infarction", "arm pain", "jaw pain", "crushing", "stemi"],
+      "example_input": "Patient complaining of severe crushing chest pain radiating to the left arm, diaphoretic.",
+      "protocols": [
+        "**Matched Protocol: Suspected Heart Attack (AMI)**",
+        "Ensure scene safety and approach calmly. Do not allow the patient to walk — keep them still.",
+        "Sit the patient upright (or in the position they find most comfortable, usually sitting up).",
+        "Loosen any tight clothing around the neck and chest.",
+        "Reassure the patient — keep them calm and warm.",
+        "Assess and monitor: level of consciousness, breathing rate, pulse rate and rhythm.",
+        "Apply oxygen via mask if the patient appears breathless or their oxygen saturation is low.",
+        "Ask if the patient has any known heart condition or prescribed medication they carry (e.g., a spray under the tongue) — assist them in taking it if prescribed.",
+        "Do NOT give the patient food or drink.",
+        "Attach an AED and monitor for cardiac rhythm changes. Be prepared to use it if the patient loses consciousness.",
+        "Record exact time of symptom onset — this is critical information for the receiving hospital.",
+        "Arrange urgent transport to the nearest cardiac-capable facility and notify them in advance."
+      ]
+    },
+    {
+      "scenario_name": "Stroke / Cerebrovascular Accident (CVA)",
+      "keywords": ["stroke", "cva", "facial droop", "slurred speech", "weakness", "FAST", "arm drift", "numbness"],
+      "example_input": "Elderly patient has sudden onset of right-sided weakness and slurred speech.",
+      "protocols": [
+        "**Matched Protocol: Suspected Stroke (CVA)**",
+        "Ensure scene safety.",
+        "Perform the FAST assessment: Face (ask to smile — does one side droop?), Arms (ask to raise both — does one drift down?), Speech (ask to repeat a phrase — is it slurred or strange?), Time (record exact time symptoms started).",
+        "Place the patient in a comfortable, supported position — ideally sitting up slightly.",
+        "Do NOT give the patient anything to eat or drink — swallowing may be impaired.",
+        "Maintain a clear airway. If unconscious or vomiting, place in the recovery position.",
+        "Regularly assess and record the patient's level of consciousness (AVPU or GCS).",
+        "Keep the patient warm and calm. Avoid unnecessary movement.",
+        "Note the exact time of symptom onset — communicate this clearly to the receiving team.",
+        "Arrange urgent transport to a stroke-capable facility (Level 4 or above). Pre-alert the hospital on route."
+      ]
+    },
+    {
+      "scenario_name": "Severe Asthma / Respiratory Distress",
+      "keywords": ["asthma", "wheezing", "shortness of breath", "difficulty breathing", "respiratory distress", "copd"],
+      "example_input": "Patient with known asthma has severe shortness of breath, audible wheezing, and is speaking in short phrases.",
+      "protocols": [
+        "**Matched Protocol: Severe Asthma / Respiratory Distress**",
+        "Ensure scene safety.",
+        "Sit the patient upright — do not lay them down as this worsens breathing.",
+        "Reassure the patient. Anxiety worsens a breathing attack — keep them calm.",
+        "Loosen any tight clothing around the chest and neck.",
+        "Ask about their medical history: known asthma? Do they have an inhaler with them? Assist them in using their own prescribed inhaler.",
+        "Apply supplemental oxygen via mask if available and if oxygen saturation appears low.",
+        "Monitor breathing rate, oxygen saturation, and level of consciousness continuously.",
+        "Watch for warning signs of a life-threatening attack: inability to speak, silent chest, cyanosis (blue lips), exhaustion.",
+        "If the patient becomes unconscious and stops breathing normally — begin CPR.",
+        "Arrange urgent transport and pre-alert the receiving facility of a severe respiratory emergency."
+      ]
+    },
+    {
+      "scenario_name": "Anaphylaxis / Severe Allergic Reaction",
+      "keywords": ["allergic", "anaphylaxis", "bee sting", "swelling", "hives", "throat closing", "food allergy"],
+      "example_input": "Patient ate peanuts and is now covered in hives, throat is swelling, and has severe breathing difficulty.",
+      "protocols": [
+        "**Matched Protocol: Anaphylaxis / Severe Allergic Reaction**",
+        "Ensure scene safety. Identify and remove the patient from the trigger source if still present.",
+        "Call for ALS/advanced backup immediately — anaphylaxis is life-threatening.",
+        "Assess the airway first: listen for stridor (a high-pitched wheeze) which indicates severe swelling.",
+        "Lay the patient flat with their legs elevated if they feel faint or have low blood pressure. If breathing is difficult, allow them to sit slightly upright.",
+        "Check if the patient carries a prescribed auto-injector (e.g., EpiPen) — assist them in using it as instructed on the device.",
+        "Apply supplemental oxygen via mask.",
+        "Loosen tight clothing around the neck and chest.",
+        "Monitor airway, breathing, and circulation continuously — be prepared to manage the airway or start CPR.",
+        "Remove any identifiable trigger (stinger from a bee sting by scraping — do not squeeze).",
+        "Arrange immediate transport and pre-alert the receiving facility of suspected anaphylaxis."
+      ]
+    },
+    {
+      "scenario_name": "Gun Shot Wound (GSW) / Penetrating Trauma",
+      "keywords": ["gsw", "gun shot", "shot", "bullet", "penetrating", "stabbed", "stab wound"],
+      "example_input": "Patient shot in the chest, bleeding heavily with severe breathing difficulty.",
+      "protocols": [
+        "**Matched Protocol: Gun Shot Wound (GSW) / Penetrating Trauma**",
+        "STOP — do not enter the scene until law enforcement has confirmed it is safe.",
+        "Don appropriate PPE including gloves before touching the patient.",
+        "Control life-threatening bleeding FIRST: apply firm direct pressure to wounds using a gloved hand and a dressing. For a limb wound, apply a tourniquet 5–7cm above the wound and tighten until bleeding stops. Note the time of application.",
+        "For wounds at the neck, groin, or armpit (junctions where a tourniquet cannot be applied) — pack the wound tightly with gauze and apply sustained firm pressure.",
+        "Assess breathing: look for a sucking chest wound (air moving in and out of a hole in the chest). If present, seal it with a gloved hand or an occlusive dressing taped on three sides.",
+        "If the patient is struggling to breathe and the chest is not moving evenly on both sides — suspect a tension pneumothorax. Inform ALS immediately.",
+        "Maintain cervical spine precautions only if there are specific signs of a neck/spine injury.",
+        "Keep the patient warm — cover with blankets to prevent heat loss.",
+        "Do not remove objects embedded in the wound — stabilise them in place.",
+        "Minimise time on scene. Load the patient and transport urgently to the nearest trauma-capable centre. Pre-alert on route."
+      ]
+    },
+    {
+      "scenario_name": "Thermal Burns (Severe)",
+      "keywords": ["burn", "fire", "flames", "thermal", "scalded", "burnt", "boiling water"],
+      "example_input": "Patient trapped in a house fire, has 2nd and 3rd-degree burns over 40% of their body.",
+      "protocols": [
+        "**Matched Protocol: Thermal Burns (Severe)**",
+        "Ensure scene safety — do not enter a burning building without fire service clearance.",
+        "Stop the burning process: remove the patient from the heat source. Remove smouldering or soaked clothing and any jewellery near the burn area — but do NOT remove clothing that is stuck to the skin.",
+        "Cool the burn with cool (not cold/icy) running water for 20 minutes. Do not use ice, butter, or any cream.",
+        "Assess the airway: look for soot around the nose and mouth, singed facial hair, hoarseness, or a sooty cough — these indicate a possible airway burn. Call for ALS urgently.",
+        "Apply supplemental oxygen, especially if there was smoke inhalation or if you are in an enclosed space scenario.",
+        "Estimate the extent of the burns using the Rule of Nines (each arm = 9%, each leg = 18%, front torso = 18%, back torso = 18%, head = 9%).",
+        "Cover the burned areas with a clean, dry, non-fluffy dressing or cling film (applied loosely). Do not wrap tightly.",
+        "Keep the patient warm — burns patients lose heat rapidly. Use blankets on unburned areas.",
+        "Do not burst blisters.",
+        "Record estimated burn area and depth and communicate this to the receiving facility.",
+        "Arrange urgent transport to a burns-capable facility. Pre-alert with burn area estimate and mechanism."
+      ]
+    },
+    {
+      "scenario_name": "Vaginal Bleeding in Pregnancy (Late-Term / Obstetric Hemorrhage)",
+      "keywords": ["pregnant", "pregnancy", "vaginal bleeding", "obstetric", "postpartum", "placenta", "3rd trimester", "heavy bleeding", "delivery"],
+      "example_input": "32-year-old female, 36 weeks pregnant, experiencing sudden, heavy painless vaginal bleeding.",
+      "protocols": [
+        "**Matched Protocol: Vaginal Bleeding in Late Pregnancy (Obstetric Hemorrhage)**",
+        "Ensure scene safety and maintain patient privacy.",
+        "Position the patient on her LEFT side (left lateral decubitus). This prevents the weight of the uterus pressing on a major vein (vena cava) which can cause a dangerous drop in blood pressure.",
+        "Do NOT perform an internal vaginal examination — this can worsen bleeding.",
+        "Assess for signs of shock: is the patient pale, cold and sweaty? Is her pulse rapid and weak? Is she confused or drowsy?",
+        "Apply supplemental oxygen via mask.",
+        "Place clean absorbent pads externally to estimate the amount of blood loss — count the number of soaked pads and communicate this to the hospital.",
+        "Keep the patient warm and reassured.",
+        "Ask about the pregnancy: how many weeks? Any previous complications? Any pain alongside the bleeding?",
+        "Monitor level of consciousness, pulse, and breathing continuously.",
+        "Request ALS backup immediately.",
+        "Arrange immediate transport to a facility with obstetric and surgical capabilities. Pre-alert the hospital."
+      ]
+    },
+    {
+      "scenario_name": "Ectopic Pregnancy / Miscarriage (Early Pregnancy Vaginal Bleeding)",
+      "keywords": ["miscarriage", "ectopic", "early pregnancy", "spotting", "abdominal pain female", "pelvic pain", "1st trimester"],
+      "example_input": "24-year-old female, 8 weeks pregnant, complains of severe sharp lower abdominal pain and vaginal bleeding.",
+      "protocols": [
+        "**Matched Protocol: Early Pregnancy Complication (Possible Ectopic / Miscarriage)**",
+        "Ensure scene safety. Maintain privacy and dignity for the patient at all times.",
+        "Assess the patient's level of consciousness and overall condition.",
+        "Assess for signs of internal bleeding and shock: pale skin, rapid weak pulse, low blood pressure, dizziness, severe shoulder-tip pain.",
+        "An ectopic pregnancy that has ruptured is a life-threatening emergency — treat urgently even if the patient appears stable.",
+        "Lay the patient flat if they feel faint, or in the position of comfort if pain is severe.",
+        "Apply supplemental oxygen if the patient appears unwell or in shock.",
+        "Place clean absorbent pads externally. Retain any tissue that has been passed — place in a clean container for hospital evaluation. Do not discard.",
+        "Keep the patient warm and provide emotional support — this is a deeply distressing situation.",
+        "Monitor vital signs (pulse, breathing, consciousness) continuously.",
+        "Arrange urgent transport to a facility with gynaecological and surgical capabilities. Pre-alert."
+      ]
+    },
+    {
+      "scenario_name": "Severe Hemorrhage / Major Trauma",
+      "keywords": ["bleeding", "hemorrhage", "amputation", "blood loss", "machete", "cut", "arterial"],
+      "example_input": "Victim sustained a deep machete cut to the thigh and is bleeding profusely.",
+      "protocols": [
+        "**Matched Protocol: Severe Hemorrhage / Major Trauma**",
+        "Ensure scene safety. Don appropriate PPE (gloves) before touching the patient.",
+        "Expose the wound — cut away clothing to clearly see the wound.",
+        "Apply firm, direct pressure immediately using the cleanest material available (sterile dressing, clothing).",
+        "If the bleeding is on a limb and life-threatening, apply a tourniquet 5–7cm above the wound. Tighten until the bleeding stops completely. Note the exact time of application — write it on the patient's skin.",
+        "Do not remove a tourniquet once applied.",
+        "For wounds at the groin, armpit, or neck where a tourniquet cannot be applied — pack the wound tightly with gauze and apply sustained firm pressure for at least 3 minutes without releasing.",
+        "Assess for signs of shock: rapid weak pulse, pale cold skin, decreased consciousness.",
+        "Keep the patient warm — cover with blankets. Heat loss worsens shock.",
+        "Lay the patient flat. If they feel faint, raise the legs slightly unless a spinal injury is suspected.",
+        "Monitor pulse, breathing, and level of consciousness continuously.",
+        "Arrange urgent transport to the nearest trauma-capable facility. Pre-alert."
+      ]
+    },
+    {
+      "scenario_name": "Seizures / Status Epilepticus",
+      "keywords": ["seizure", "convulsions", "epilepsy", "shaking", "foaming at the mouth", "status epilepticus", "fitting"],
+      "example_input": "Patient has been actively seizing for over 5 minutes without regaining consciousness.",
+      "protocols": [
+        "**Matched Protocol: Seizure / Status Epilepticus**",
+        "Ensure scene safety. Do not restrain the patient — guide them gently away from dangerous objects.",
+        "Note the exact time the seizure started.",
+        "Protect the patient's head — place something soft underneath it.",
+        "Do NOT put anything in the patient's mouth. Do not try to hold the tongue down.",
+        "Clear the immediate area of hard or sharp objects that the patient could strike.",
+        "After the seizure stops, place the patient on their side (recovery position) to protect the airway.",
+        "Assess the airway — clear any secretions or vomit using a suction device if available.",
+        "Assess breathing and pulse. If absent, begin CPR.",
+        "Check blood glucose — hypoglycaemia (low blood sugar) is a common and treatable cause of seizures.",
+        "Record: how long the seizure lasted, what the movements looked like, whether the patient is known to have epilepsy, any events before the seizure.",
+        "Request ALS response if the seizure lasted more than 5 minutes, if a second seizure occurs, or if the patient does not regain consciousness within 10 minutes.",
+        "Arrange transport and monitor continuously."
+      ]
+    },
+    {
+      "scenario_name": "Hypoglycemia / Diabetic Emergency",
+      "keywords": ["diabetic", "hypoglycemia", "low blood sugar", "insulin", "confused", "sweaty and confused"],
+      "example_input": "Known diabetic patient is found confused, irritable, pale, and sweating profusely.",
+      "protocols": [
+        "**Matched Protocol: Hypoglycaemia / Diabetic Emergency**",
+        "Ensure scene safety.",
+        "Assess level of consciousness: is the patient conscious and able to swallow safely?",
+        "Check blood glucose using a glucometer if available. A reading below 4.0 mmol/L (70 mg/dL) confirms hypoglycaemia.",
+        "If the patient is CONSCIOUS and can swallow safely: give them a fast-acting sugar (e.g., glucose tablets, a sugary drink, or a few spoonfuls of sugar dissolved in water). Assist them in drinking it.",
+        "After 10–15 minutes, recheck blood glucose and assess if symptoms have improved. If still low, repeat the sugary drink.",
+        "Once the patient improves, give a longer-acting carbohydrate snack (e.g., bread, biscuits) to stabilise blood sugar.",
+        "If the patient is UNCONSCIOUS or CANNOT swallow: do NOT attempt to give anything by mouth — there is a choking risk.",
+        "For an unconscious hypoglycaemic patient: place in the recovery position, maintain airway, apply oxygen, and request ALS urgently.",
+        "Reassess blood glucose every 5–10 minutes.",
+        "Note: even if the patient recovers fully, they should be assessed at a hospital to identify the cause.",
+        "Arrange transport if the patient does not improve rapidly or if they are unconscious."
+      ]
+    },
+    {
+      "scenario_name": "Suspected Spinal Injury",
+      "keywords": ["fall from height", "spinal", "neck pain", "back pain", "paralyzed", "can't move legs", "tingling"],
+      "example_input": "Patient fell from a 3-story building, complains of severe back pain and cannot feel their legs.",
+      "protocols": [
+        "**Matched Protocol: Suspected Spinal Injury**",
+        "Ensure scene safety.",
+        "Tell the patient firmly: 'Do NOT move. Keep still. Help is here.' Uncontrolled movement can worsen a spinal injury.",
+        "Apply manual in-line cervical spine stabilisation immediately — place your hands on both sides of the patient's head and hold it in a neutral position. Do not release until a collar and full immobilisation are in place.",
+        "Assess Airway, Breathing, and Circulation. Use a jaw-thrust to open the airway (not head-tilt chin-lift) to avoid neck movement.",
+        "Apply supplemental oxygen if available.",
+        "Apply a correctly sized cervical collar once available and trained to do so.",
+        "Check neurovascular status in all four limbs: ask the patient if they can feel and move their fingers and toes.",
+        "Log-roll the patient onto a spinal board or scoop stretcher using a minimum of 3 trained people — maintain spinal alignment throughout.",
+        "Pad any gaps between the patient and the board for comfort and to prevent pressure points.",
+        "Reassess neurovascular status after immobilisation.",
+        "Monitor level of consciousness and vital signs continuously.",
+        "Arrange smooth, urgent transport to a trauma-capable facility. Avoid sudden movements."
+      ]
+    },
+    {
+      "scenario_name": "Poisoning / Overdose",
+      "keywords": ["poison", "overdose", "od", "ingested", "drugs", "pills", "toxic", "suicide attempt"],
+      "example_input": "Patient found unresponsive with empty pill bottles nearby and pinpoint pupils.",
+      "protocols": [
+        "**Matched Protocol: Poisoning / Overdose**",
+        "Ensure scene safety. Look for hazards — chemical containers, drug paraphernalia, violence risk. Do not enter a scene with hazardous fumes without appropriate protection.",
+        "Wear gloves. Do not touch substances directly.",
+        "Assess level of consciousness — approach, call the patient's name, apply a painful stimulus.",
+        "Assess and manage the airway: if unconscious, open the airway and place in the recovery position if breathing.",
+        "Assess breathing rate and depth: very slow or shallow breathing (less than 8 breaths per minute) is dangerous — support with a BVM.",
+        "Look for clues: pill bottles, packaging, syringes, containers — collect and bring all of these to hospital. Note what was found.",
+        "Observe for characteristic signs: pinpoint pupils (opioids), widely dilated pupils (stimulants/certain other substances), saliva/frothing, abnormal muscle movements.",
+        "Do NOT induce vomiting.",
+        "Check blood glucose.",
+        "Position: if unconscious but breathing — recovery position. If unconscious and not breathing — begin CPR.",
+        "Request ALS response urgently.",
+        "Monitor closely during transport: these patients can deteriorate rapidly. Track breathing, pulse, and consciousness every few minutes."
+      ]
+    },
+    {
+      "scenario_name": "Snake Bite",
+      "keywords": ["snake", "bite", "venom", "swelling leg", "fang marks", "viper", "cobra"],
+      "example_input": "Farmer was bitten by a snake on the calf, severe swelling, pain, and fang marks are visible.",
+      "protocols": [
+        "**Matched Protocol: Snake Bite**",
+        "Ensure scene safety — move the patient away from the snake. Do not attempt to catch or handle the snake.",
+        "Keep the patient calm and still. Movement and activity speed up venom absorption — the patient should rest completely.",
+        "Lay the patient down and immobilise the affected limb. Position it at or just below heart level.",
+        "Remove tight clothing, watches, rings, or jewellery near the bite site — swelling may develop rapidly.",
+        "Do NOT: cut the wound, attempt to suck out venom, apply ice or heat, apply a tight tourniquet, or attempt any traditional remedies.",
+        "If trained: apply a broad crepe pressure bandage over the bite site and up the limb (for neurotoxic bites only — cobra, mamba). This slows lymphatic spread. Do NOT apply for vipers (puff adder, Gaboon viper) as it increases local tissue damage.",
+        "Assess airway, breathing, and circulation.",
+        "Apply supplemental oxygen if breathing is compromised.",
+        "Try to describe the snake to emergency services: size, colour, pattern if safely observed — do not risk being bitten again.",
+        "Monitor for signs of systemic envenomation: drooping eyelids, difficulty swallowing, difficulty breathing, spreading redness.",
+        "Arrange urgent transport to a facility that has antivenom. Pre-alert with the suspected snake type if known."
+      ]
+    },
+    {
+      "scenario_name": "Pediatric Choking / Foreign Body Airway Obstruction",
+      "keywords": ["choking", "child", "infant", "toddler", "turning blue", "stridor", "foreign body", "airway obstruction"],
+      "example_input": "2-year-old child swallowed a toy, is grasping their throat, unable to cough, and lips are turning blue.",
+      "protocols": [
+        "**Matched Protocol: Pediatric Choking / Foreign Body Airway Obstruction**",
+        "Assess the severity: if the child is coughing forcefully and making noise, encourage continued coughing — do not interfere.",
+        "If the cough is ineffective, silent, or the child cannot breathe — act immediately.",
+        "For a CHILD over 1 year: give 5 firm back blows between the shoulder blades using the heel of your hand. Check the mouth after each blow — remove any visible object.",
+        "If back blows fail: give 5 abdominal thrusts (Heimlich manoeuvre). Stand or kneel behind the child. Make a fist above the navel and below the ribs. Pull sharply inward and upward. Check after each thrust.",
+        "Alternate 5 back blows and 5 abdominal thrusts until the object clears or the child loses consciousness.",
+        "For an INFANT under 1 year: give 5 back blows face-down on your lap, then 5 chest thrusts (NOT abdominal thrusts). Use 2 fingers on the lower half of the breastbone.",
+        "If the child becomes UNRESPONSIVE: lower them carefully to the ground. Call for help loudly.",
+        "Begin infant/child CPR starting with 30 chest compressions. Before giving rescue breaths, look in the mouth — remove any visible object only if you can clearly see and reach it.",
+        "Continue CPR until the object is removed, the child recovers, or ALS takes over.",
+        "Even if the object is successfully removed, the child must be assessed in hospital."
+      ]
+    },
+    {
+      "scenario_name": "Head Injury / Traumatic Brain Injury (TBI)",
+      "keywords": ["head injury", "tbi", "skull fracture", "concussion", "unconscious after fall", "head trauma"],
+      "example_input": "Patient involved in an RTA, hit their head on the windshield, briefly lost consciousness, and is now vomiting.",
+      "protocols": [
+        "**Matched Protocol: Head Injury / Traumatic Brain Injury (TBI)**",
+        "Ensure scene safety.",
+        "Assume a cervical spine injury is present until proven otherwise — apply manual in-line stabilisation immediately.",
+        "Assess level of consciousness using the Glasgow Coma Scale (GCS) or AVPU (Alert, Voice, Pain, Unresponsive). Record the score.",
+        "Assess the airway: a reduced level of consciousness increases the risk of airway obstruction. Keep the airway open using a jaw-thrust manoeuvre.",
+        "Apply supplemental oxygen via mask.",
+        "Assess both pupils with a light: are they equal in size and reactive? An unequal or fixed dilated pupil is a critical sign — alert the receiving hospital immediately.",
+        "Control any external bleeding from the scalp with firm direct pressure. Do not apply pressure if you suspect a skull fracture — instead apply a ring pad around the wound.",
+        "Do NOT give the patient anything to eat or drink.",
+        "Keep the patient's head and body as still as possible. Apply a cervical collar when available.",
+        "Monitor level of consciousness, pupil response, and breathing continuously every few minutes. Any deterioration is urgent.",
+        "Arrange immediate transport to a facility with neurosurgical capabilities. Pre-alert with GCS score and pupil findings."
+      ]
+    },
+    {
+      "scenario_name": "Extremity Fracture",
+      "keywords": ["fracture", "broken bone", "broken leg", "deformity", "bone protruding", "open fracture", "broken arm"],
+      "example_input": "Patient fell while running, obvious deformity to the right lower leg with bone protruding through the skin.",
+      "protocols": [
+        "**Matched Protocol: Extremity Fracture**",
+        "Ensure scene safety.",
+        "Expose the injury by carefully cutting away clothing — do not attempt to remove clothing over the injured limb.",
+        "For an OPEN fracture (bone visible or wound near the fracture): cover the wound with a clean, moist sterile dressing. Do not press on the exposed bone.",
+        "Control any bleeding by applying gentle pressure around (not on) the wound.",
+        "Do not attempt to straighten or realign the fracture — splint it in the position found.",
+        "Immobilise the limb: apply a splint that supports the joint above AND the joint below the fracture. Use a purpose-built splint, traction splint (for femur), rolled blankets, or improvised padding.",
+        "Check the neurovascular status of the limb before and after splinting: can the patient feel and move their fingers or toes? Is there a pulse distal to the injury?",
+        "Document any changes in neurovascular status after movement or splinting.",
+        "Elevate the injured limb if no spinal injury is suspected.",
+        "Keep the patient warm and reassured.",
+        "Arrange transport and handle the patient smoothly to minimise movement of the injured limb."
+      ]
+    },
+    {
+      "scenario_name": "Chemical Burns",
+      "keywords": ["chemical", "acid", "alkali", "corrosive", "splashed", "eyes burn", "industrial accident"],
+      "example_input": "Factory worker had concentrated industrial acid splashed over their arms and chest.",
+      "protocols": [
+        "**Matched Protocol: Chemical Burns**",
+        "STOP — ensure scene safety first. Identify the substance if possible. Do not enter the area without appropriate PPE (gloves, eye protection, apron).",
+        "Alert hazmat or fire services if large-scale chemical contamination is involved.",
+        "Remove the patient from the contaminated area if safe to do so.",
+        "Brush off any dry chemical powder from the skin BEFORE adding water. Use a gloved hand or brush.",
+        "Begin continuous irrigation: flush the affected area with large volumes of clean, cool running water for a minimum of 20 minutes. Do not stop early.",
+        "While irrigating: remove contaminated clothing and jewellery (gloved hands only) — cut away if necessary to avoid spreading contamination to unaffected areas.",
+        "If the eyes are affected: irrigate with water continuously, flowing from the inner corner outward. Ask the patient to blink during irrigation. Remove contact lenses if present and the patient is able.",
+        "Assess airway, breathing, and circulation. Chemical fumes can cause airway injury — listen for hoarseness or coughing.",
+        "Apply supplemental oxygen if there was inhalation exposure.",
+        "After irrigation, cover the burn with a dry, sterile dressing.",
+        "Note the exact substance and concentration if known and communicate this clearly to the hospital.",
+        "Arrange urgent transport. Continue irrigation en route if possible."
+      ]
+    },
+    {
+      "scenario_name": "General Trauma / Medical Emergency",
+      "keywords": ["trauma", "sick", "pain", "fever", "weak", "dizzy", "emergency", "help"],
+      "example_input": "Patient is feeling generally unwell, dizzy, and weak.",
+      "protocols": [
+        "**Matched Protocol: General Assessment**",
+        "Ensure scene safety and don appropriate PPE.",
+        "Introduce yourself and gain the patient's consent to assess them.",
+        "Perform a primary assessment — Airway, Breathing, Circulation, Disability, Exposure (ABCDE).",
+        "Assess Airway: is it open and clear? Can the patient speak?",
+        "Assess Breathing: look for chest rise and fall, count breaths per minute, listen for abnormal sounds, check oxygen saturation if a pulse oximeter is available.",
+        "Assess Circulation: check pulse rate, rhythm, and strength. Look for pale/cold/clammy skin. Check capillary refill time (press fingertip for 5 seconds — it should return to pink within 2 seconds).",
+        "Assess Disability: AVPU (Alert, Voice, Pain, Unresponsive). Check pupils. Check blood glucose.",
+        "Expose: remove or loosen clothing to examine the body for injuries, rashes, or signs of illness — maintain dignity and warmth.",
+        "Obtain a SAMPLE history: Symptoms, Allergies, Medications, Past medical history, Last meal, Events leading up to this.",
+        "Place the patient in the most appropriate position of comfort.",
+        "Monitor and record all vital signs and any changes.",
+        "Arrange transport to the most appropriate facility for the presenting condition."
+      ]
+    }
+  ]
+}

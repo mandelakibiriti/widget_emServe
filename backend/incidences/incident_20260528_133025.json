@@ -1,0 +1,100 @@
+{
+  "dispatchId": "378fd04a-ba52-4e11-8cfc-7691b2a6c29d",
+  "generatedAt": "2026-05-28T10:30:24.447Z",
+  "source": "extension",
+  "role": "dispatcher",
+  "callerInfo": {
+    "phoneCountryCode": "+254",
+    "phoneNumber": "",
+    "name": "",
+    "isPatient": false,
+    "relationshipToPatient": ""
+  },
+  "patientInfo": {
+    "firstName": "",
+    "middleName": "",
+    "lastName": "",
+    "idType": "",
+    "idNumber": "",
+    "ageGroup": "child",
+    "approxAge": "",
+    "sex": ""
+  },
+  "incidentInfo": {
+    "type": "single",
+    "description": "Student fell while running, there is visible deformity to the right lower leg with bone protruding through the skin",
+    "priority": "low",
+    "multiAgency": {
+      "fire": false,
+      "security": false
+    },
+    "consciousness": "",
+    "breathing": "",
+    "activelyBleeding": false,
+    "medicalHistory": "",
+    "location": {
+      "address": "Meru",
+      "landmark": ""
+    }
+  },
+  "logistics": {
+    "ambulanceId": "",
+    "facilityId": "",
+    "contactedAmbulance": false,
+    "contactedFacility": false
+  },
+  "rawForm": {
+    "country_code": "+254",
+    "phone_number": "",
+    "caller_name": "",
+    "is_patient": "no",
+    "relationship": "",
+    "patient_known": "no",
+    "id_type": "",
+    "id_number": "",
+    "patient_first_name": "",
+    "patient_middle_name": "",
+    "patient_last_name": "",
+    "patient_age_group": "child",
+    "approx_age": "",
+    "sex": "",
+    "incident_type": "single",
+    "incident_description": "Student fell while running, there is visible deformity to the right lower leg with bone protruding through the skin",
+    "priority_level": "",
+    "multi_agency_fire": "no",
+    "multi_agency_security": "no",
+    "consciousness": "",
+    "breathing": "",
+    "actively_bleeding": "no",
+    "medical_history": "",
+    "incident_location": "Meru",
+    "incident_landmark": "",
+    "assign_ambulance": "",
+    "health_facility": "",
+    "contacted_ambulance": "no",
+    "contacted_facility": "no"
+  },
+  "interactionMetadata": {
+    "typingSpeed": 241,
+    "fieldOrder": [
+      "country_code",
+      "is_patient",
+      "patient_known",
+      "patient_age_group",
+      "incident_type",
+      "incident_description",
+      "multi_agency_fire",
+      "multi_agency_security",
+      "actively_bleeding",
+      "incident_location",
+      "contacted_ambulance",
+      "contacted_facility",
+      "health_facility"
+    ],
+    "corrections": 0,
+    "capturedAt": "2026-05-28T10:30:25.952Z",
+    "triggerMethod": "continuous"
+  },
+  "filename": "incident_20260528_133025.json",
+  "timestamp": "2026-05-28T10:30:31.134Z"
+}

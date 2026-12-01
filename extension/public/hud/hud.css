@@ -1,0 +1,1 @@
+.hud-scrollbar::-webkit-scrollbar{width:4px}.hud-scrollbar::-webkit-scrollbar-track{background:transparent}.hud-scrollbar::-webkit-scrollbar-thumb{background-color:#334155;border-radius:20px}.hud-scrollbar::-webkit-scrollbar-thumb:hover{background-color:#475569}@keyframes ping-fast{75%,to{transform:scale(2);opacity:0}}@keyframes ping-slow{75%,to{transform:scale(2.2);opacity:0}}

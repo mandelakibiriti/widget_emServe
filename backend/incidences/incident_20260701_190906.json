@@ -1,0 +1,89 @@
+{
+  "dispatchId": "a214fa54-9b72-4fd0-8454-8778035ad8b3",
+  "generatedAt": "2026-07-01T16:09:04.629Z",
+  "source": "extension",
+  "role": "dispatcher",
+  "callerInfo": {
+    "phoneCountryCode": "+254",
+    "phoneNumber": "",
+    "name": "",
+    "isPatient": false,
+    "relationshipToPatient": ""
+  },
+  "patientInfo": {
+    "firstName": "",
+    "middleName": "",
+    "lastName": "",
+    "idType": "",
+    "idNumber": "",
+    "ageGroup": "child",
+    "approxAge": "",
+    "sex": ""
+  },
+  "incidentInfo": {
+    "type": "single",
+    "description": "None",
+    "priority": "low",
+    "multiAgency": {
+      "fire": true,
+      "security": false
+    },
+    "consciousness": "",
+    "breathing": "",
+    "activelyBleeding": false,
+    "medicalHistory": "",
+    "location": {
+      "address": "",
+      "landmark": ""
+    }
+  },
+  "logistics": {
+    "ambulanceId": "",
+    "facilityId": "",
+    "contactedAmbulance": false,
+    "contactedFacility": false
+  },
+  "rawForm": {
+    "country_code": "+254",
+    "phone_number": "",
+    "caller_name": "",
+    "is_patient": "no",
+    "relationship": "",
+    "patient_known": "no",
+    "id_type": "",
+    "id_number": "",
+    "patient_first_name": "",
+    "patient_middle_name": "",
+    "patient_last_name": "",
+    "patient_age_group": "child",
+    "approx_age": "",
+    "sex": "",
+    "incident_type": "single",
+    "incident_description": "None",
+    "priority_level": "",
+    "multi_agency_fire": "yes",
+    "multi_agency_security": "no",
+    "consciousness": "",
+    "breathing": "",
+    "actively_bleeding": "no",
+    "medical_history": "",
+    "incident_location": "",
+    "incident_landmark": "",
+    "assign_ambulance": "",
+    "health_facility": "",
+    "contacted_ambulance": "no",
+    "contacted_facility": "no"
+  },
+  "interactionMetadata": {
+    "typingSpeed": 32,
+    "fieldOrder": [
+      "incident_description",
+      "multi_agency_fire"
+    ],
+    "corrections": 2,
+    "capturedAt": "2026-07-01T16:09:06.141Z",
+    "triggerMethod": "continuous"
+  },
+  "filename": "incident_20260701_190906.json",
+  "timestamp": "2026-07-01T16:09:11.182Z"
+}
